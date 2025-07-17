@@ -1,19 +1,16 @@
 {
-    "name": "openai-php/client",
-    "description": "OpenAI PHP is a supercharged PHP API client that allows you to interact with the Open AI API",
+    "name": "borkweb/openai-php-74-client",
+    "description": "A PHP 7.4 backport of the OpenAI PHP SDK",
     "keywords": ["php", "openai", "sdk", "codex", "GPT-3", "DALL-E", "api", "client", "natural", "language", "processing"],
     "license": "MIT",
     "authors": [
         {
-            "name": "Nuno Maduro",
-            "email": "enunomaduro@gmail.com"
-        },
-        {
-            "name": "Sandro Gehri"
+            "name": "Matthew Batchelder",
+            "email": "borkweb@gmail.com"
         }
     ],
     "require": {
-        "php": "^8.2.0",
+        "php": "^7.4",
         "php-http/discovery": "^1.20.0",
         "php-http/multipart-stream-builder": "^1.4.2",
         "psr/http-client": "^1.0.3",
