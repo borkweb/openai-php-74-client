@@ -1,3 +1,5 @@
+NOTE: THIS IS NOT FUNCTIONAL YET
+
 <p align="center">
     <img src="https://raw.githubusercontent.com/openai-php/client/main/art/example.png" width="600" alt="OpenAI PHP">
     <p align="center">
